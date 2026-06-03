@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1005735787428",
+    "project_id": "gymbookingsystem-659c0",
+    "storage_bucket": "gymbookingsystem-659c0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1005735787428:android:926080a5c8a23cc2239f31",
+        "android_client_info": {
+          "package_name": "com.example.gymbooking"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCYo4wT62-6WDRfYDiUqZNZ9zgDQnuEVGk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
